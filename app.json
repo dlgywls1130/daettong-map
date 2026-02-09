@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "대똥여지도",
+    "slug": "daeddong-yeojido",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.daeddong.yeojido"
+    },
+    "android": {
+      "package": "com.daeddong.yeojido",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBvcebDtwN0X4TAEchwuqboVPMGTG4gJX4"
+        }
+      }
+    },
+    "web": {
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "이 앱은 화장실 위치를 저장하기 위해 위치 정보를 사용합니다."
+        }
+      ]
+    ],
+    "extra": {
+      "GOOGLE_PLACES_KEY_ANDROID": "AIzaSyBvcebDtwN0X4TAEchwuqboVPMGTG4gJX4",
+      "GOOGLE_PLACES_KEY_IOS": "AIzaSyBLpdpSRZP9UUyI6BE2xweo6ANg_TLbIdo"
+    }
+  }
+}
+
